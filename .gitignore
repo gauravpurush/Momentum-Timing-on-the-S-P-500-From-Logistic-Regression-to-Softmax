@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+reports/
+# raw data is cached locally with a checksum; remove this line if you want to commit it deliberately
+data/raw/
+.venv/
