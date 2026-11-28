@@ -1,0 +1,7 @@
+,0
+OOS log-loss,1.5662318942386753
+Uniform baseline log(K),1.6094379124341003
+Skill (1 - ll/log K),0.02684540848803585
+80% range coverage,0.9518457975752622
+"Corr(exp_ret, realised)",0.04021881446861391
+Hit rate (sign),0.5452935567361394
